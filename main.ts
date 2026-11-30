@@ -62,6 +62,14 @@ function main(): void {
   }
 
   copyFileSync(postsPath, join(OUTPUT_DIR, "POSTS.json"));
+
+  // Verify the copy is byte-identical to the source before reporting success:
+  // a truncated or partial copy must fail the run instead of passing silently.
+  const copied = readFileSync(join(OUTPUT_DIR, "POSTS.json"));
+  const source = readFileSync(postsPath);
+  if (!copied.equals(source)) {
+    throw new Error("POSTS.json copy does not match the source, aborting");
+  }
   console.log(
     `POSTS.json (${posts.length} posts, @${[...handles][0]}) -> ${OUTPUT_DIR}`,
   );
