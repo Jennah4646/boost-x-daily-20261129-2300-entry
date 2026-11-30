@@ -4,7 +4,7 @@
 // account, all distinct) and copy it unchanged to /output/POSTS.json,
 // where the gate reads it. The posts themselves were made by the entrant
 // on X, each a quote of a different @makefunai pool post, carrying
-// make.fun / @makefunai and play code makefun-guppy-teacup-helium.
+// make.fun / @makefunai and play code makefun-belfry-bantam-dynamo.
 // Scoring (per the bounty rules, applied by the house, not here):
 //   score = sum over posts of (likes + 2 * reposts + 2 * quotes);
 //   replies count 0, views break exact ties only.
